@@ -9,12 +9,13 @@ To centralize my learning history, documenting the technologies, tools, and know
 ## 🗂️ Repository Structure - example
 
 ```text
-learning-archive/
-├── DIO/
-│   ├── Node.js Developer/
-│   └── Blockchain Developer/
-├── Udemy/
-│   └── Course Name/
+my_certificates/
+├── DIO_Binance_blockchain_dev_solidity_2025/
+│   ├── 00_intro_a_blockchain_cert.pdf 
+│   ├── 01_Introd_web3.pdf 
+├── DIO_Microsoft_AI_103_2026/
+│   ├── 00_analise_de_texto_e_fala.pdf 
+│   ├── 01_agentes.pdf 
 ├── Bootcamps/
 └── Other/
 ```
